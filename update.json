@@ -1,13 +1,13 @@
 {
-  "latestVersionCode": 1,
-  "latestVersionName": "1.0",
+  "latestVersionCode": 2,
+  "latestVersionName": "1.1",
   "forceUpdate": false,
-  "updateTitle": "تحديث جديد متاح!",
-  "updateNotes": "إصلاحات وتحسينات في الأداء وإضافة مميزات جديدة.",
+  "updateTitle": "تحديث جديد تجريبي!",
+  "updateNotes": "دي تجربة لنظام التحديثات:\n- إضافة جرس الإشعارات\n- تحسينات عامة في الأداء",
   "updateUrl": "https://t.me/yehiasedek",
-  "announcementId": 0,
-  "announcementTitle": "",
-  "announcementMessage": "",
-  "announcementButtonText": "",
-  "announcementButtonUrl": ""
+  "announcementId": 1,
+  "announcementTitle": "رسالة تجريبية",
+  "announcementMessage": "أهلاً بكم! دي أول رسالة تجريبية داخل الإشعارات.",
+  "announcementButtonText": "فتح القناة",
+  "announcementButtonUrl": "https://t.me/yehiasedek"
 }
