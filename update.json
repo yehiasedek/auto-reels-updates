@@ -1,11 +1,11 @@
 {
-  "latestVersionCode": 3,
+  "latestVersionCode": 1,
   "latestVersionName": "1.1",
   "forceUpdate": false,
   "updateTitle": "تحديث جديد !",
   "updateNotes": "(((((((((((:\n- إضافة جرس الإشعارات\n- تحسينات عامة في الأداء",
   "updateUrl": "https://t.me/yehiasedek/19",
-  "announcementId": 1,
+  "announcementId": 0,
   "announcementTitle": "رسالة تجريبية",
   "announcementMessage": "أهلاً بكم! دي أول رسالة تجريبية داخل الإشعارات.",
   "announcementButtonText": "فتح القناة",
